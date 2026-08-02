@@ -1,0 +1,163 @@
+Creá un archivo llamado index.html en la raíz del proyecto y pegá dentro el siguiente contenido exacto (es el catálogo HTML de mi marca "BaraTito x Mayor"):
+
+
+
+<<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BaraTito x Mayor - Catálogo</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+  * { box-sizing: border-box; margin:0; padding:0; }
+  body { font-family:'Poppins',sans-serif; background:#FBFBFB; color:#1B1F3B; padding-bottom:70px; }
+  header { background:#1B1F3B; padding:22px 16px 28px; text-align:center; border-bottom:5px solid #FFC93C; }
+  .logo-circle { width:78px; height:78px; border-radius:50%; background:linear-gradient(145deg,#FF7A2E,#FF6B1A); display:flex; align-items:center; justify-content:center; margin:0 auto 10px; border:3px solid #FFC93C; box-shadow:0 4px 12px rgba(255,107,26,0.5); }
+  .logo-circle span { font-family:'Baloo 2',cursive; font-weight:800; font-size:20px; color:#fff; }
+  header h1 { font-family:'Baloo 2',cursive; font-weight:700; font-size:26px; color:#fff; }
+  header h1 .x { color:#FF6B1A; }
+  header p.slogan { display:inline-block; margin-top:8px; background:#FFC93C; color:#1B1F3B; font-style:italic; font-weight:600; font-size:13px; padding:6px 14px; border-radius:16px; }
+  .subhead { text-align:center; color:#FFC93C; font-size:12px; margin-top:10px; opacity:0.9; }
+  nav.chips { display:flex; overflow-x:auto; gap:8px; padding:12px 14px; background:#fff; position:sticky; top:0; z-index:10; box-shadow:0 2px 6px rgba(0,0,0,0.06); -webkit-overflow-scrolling:touch; }
+  nav.chips a { flex:0 0 auto; background:#FFF3EA; color:#FF6B1A; border:1px solid #FFD9B8; font-size:12px; font-weight:600; padding:7px 12px; border-radius:20px; text-decoration:none; white-space:nowrap; }
+  main { padding:16px 12px 10px; max-width:640px; margin:0 auto; }
+  section.rubro { margin-bottom:28px; }
+  section.rubro h2 { font-family:'Baloo 2',cursive; font-size:19px; color:#1B1F3B; border-left:6px solid #FF6B1A; padding-left:10px; margin-bottom:12px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .card { background:#fff; border-radius:14px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.08); display:flex; flex-direction:column; }
+  .card img { width:100%; aspect-ratio:1/1; object-fit:contain; background:#fff; padding:8px; }
+  .card .info { padding:8px 10px 12px; flex:1; display:flex; flex-direction:column; }
+  .card .info .name { font-size:12.5px; font-weight:600; line-height:1.3; min-height:32px; margin-bottom:6px; }
+  .card .info .price { margin-top:auto; font-family:'Baloo 2',cursive; font-weight:700; font-size:17px; color:#FF6B1A; }
+  footer { text-align:center; padding:26px 16px; color:#8a8f9e; font-size:12px; }
+  .wa-float { position:fixed; bottom:16px; right:16px; background:#25D366; color:#fff; border-radius:50px; padding:13px 18px; font-weight:700; font-size:14px; text-decoration:none; box-shadow:0 4px 14px rgba(0,0,0,0.25); display:flex; align-items:center; gap:6px; z-index:20; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo-circle"><span>TITO</span></div>
+  <h1>BaraTito <span class="x">x</span> Mayor</h1>
+  <p class="slogan">"Tito tiene lo que vos buscás"</p>
+  <p class="subhead">Entrega programada · Sin intermediarios · Todo el país</p>
+</header>
+<nav class="chips">
+  <a href="#cables">Cables y Cargadores</a>
+  <a href="#audio">Audio</a>
+  <a href="#compu">Computación</a>
+  <a href="#ilum">Iluminación</a>
+  <a href="#powerbank">Power Bank</a>
+  <a href="#smartwatch">Smartwatch</a>
+  <a href="#auto">Cargadores Auto</a>
+  <a href="#soportes">Soportes Celular</a>
+  <a href="#seguridad">Seguridad</a>
+  <a href="#hogar">Hogar</a>
+</nav>
+<main>
+<section class="rubro" id="cables">
+  <h2>Cables y Cargadores</h2>
+  <div class="grid">
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/07/Articulos-19-02-2026-07-21T140749.848-800x800.png" alt="Cable USB-C a Lightning"><div class="info"><div class="name">Cable USB-C a Lightning IBEK</div><div class="price">$3.300</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2022/12/Foco-Led-Candela-9W-FRIA-28-800x800.png" alt="Cable Tipo C a Tipo C 1M"><div class="info"><div class="name">Cable Tipo C a Tipo C 1M</div><div class="price">$4.000</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2025/06/DAZ-JUNIN-73-800x800.png" alt="Cable para iPhone 16 mallado"><div class="info"><div class="name">Cable para iPhone 16 Mallado</div><div class="price">$4.600</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/07/ARTICULOS-JULIO-26-3-2-800x800.png" alt="Cargador Cabezal 20W IBEK"><div class="info"><div class="name">Cargador Cabezal 20W IBEK</div><div class="price">$5.100</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/06/ARTICULOS-MAYO-2026-06-05T114005.683-800x800.png" alt="Cargador IBEK 38W 3 Puertos"><div class="info"><div class="name">Cargador IBEK 38W 3 Puertos</div><div class="price">$8.990</div></div></div>
+  </div>
+</section>
+<section class="rubro" id="audio">
+  <h2>Audio</h2>
+  <div class="grid">
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2024/12/Diseno-sin-titulo-32.png" alt="Auricular Vincha Cat P47 RGB"><div class="info"><div class="name">Auricular Vincha Cat P47 RGB</div><div class="price">$8.900</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2025/07/12-12-58-800x800.png" alt="Micrófono Corbatero Doble K9"><div class="info"><div class="name">Micrófono Corbatero Doble K9</div><div class="price">$11.500</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/05/ARTICULOS-JUNIO-26-3-1-800x800.png" alt="Auricular Vincha Bluetooth Plegable"><div class="info"><div class="name">Auricular Vincha BT Plegable</div><div class="price">$10.300</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/07/ARTICULOS-JULIO-26-76-1-800x800.png" alt="Micrófono Doble QY66 Lavalier"><div class="info"><div class="name">Micrófono Doble QY66 Lavalier</div><div class="price">$31.900</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/07/ARTICULOS-JULIO-26-48-1-800x800.png" alt="Parlante BT AHERO"><div class="info"><div class="name">Parlante BT AHERO Astronauta</div><div class="price">$5.900</div></div></div>
+  </div>
+</section>
+<section class="rubro" id="compu">
+  <h2>Computación</h2>
+  <div class="grid">
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/07/ARTICULOS-JULIO-26-66-800x800.png" alt="Mouse Pad Gaming AJ L-16"><div class="info"><div class="name">Mouse Pad Gaming AJ L-16</div><div class="price">$2.300</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/06/ARTICULOS-JUNIO-26-61-3-800x800.png" alt="Mouse Óptico NOGA"><div class="info"><div class="name">Mouse Óptico NOGA NG611U</div><div class="price">$3.400</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2023/12/43-800x800.png" alt="Hub USB DINAX 4 Puertos"><div class="info"><div class="name">Hub USB DINAX 4 Puertos</div><div class="price">$6.300</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/07/ARTICULOS-JULIO-26-17-800x800.png" alt="Mouse Inalámbrico IBEK"><div class="info"><div class="name">Mouse Inalámbrico IBEK</div><div class="price">$7.100</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2025/08/Articulos-2608-6-2-800x800.png" alt="Adaptador Dinax Nano USB"><div class="info"><div class="name">Adaptador Nano USB 300Mbps</div><div class="price">$6.100</div></div></div>
+  </div>
+</section>
+<section class="rubro" id="ilum">
+  <h2>Iluminación</h2>
+  <div class="grid">
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2025/12/Adelanto-Imagenes-20-12-2-1-800x800.png" alt="Linterna Chica Táctica USB"><div class="info"><div class="name">Linterna Chica Táctica USB</div><div class="price">$5.100</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/05/ARTICULOS-MAYO-67-800x800.png" alt="Llavero Luz LED USB-C"><div class="info"><div class="name">Llavero Luz LED USB-C</div><div class="price">$3.600</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/07/Articulos-19-02-2026-07-18T102229.682-800x800.png" alt="Luz Portátil Selfies DY-04"><div class="info"><div class="name">Luz Portátil Selfies DY-04</div><div class="price">$6.500</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/07/ARTICULOS-JULIO-26-39-800x800.png" alt="Aro de Luz LED Circular Mini"><div class="info"><div class="name">Aro de Luz LED Circular Mini</div><div class="price">$6.500</div></div></div>
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/07/Articulos-19-02-2026-07-21T190207.681-800x800.png" alt="Linterna Minera 5 Lámparas"><div class="info"><div class="name">Linterna Minera 5 Lámparas</div><div class="price">$7.600</div></div></div>
+  </div>
+</section>
+<section class="rubro" id="powerbank">
+  <h2>Power Bank</h2>
+  <div class="grid">
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/07/ARTICULOS-JULIO-26-8-5-800x800.png" alt="Power Bank Magnético MagSafe"><div class="info"><div class="name">Power Bank Magnético MagSafe 10.000mAh</div><div class="price">$32.900</div></div></div>
+  </div>
+</section>
+<section class="rubro" id="smartwatch">
+  <h2>Smartwatch</h2>
+  <div class="grid">
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2025/08/Articulos-0208-10-800x800.png" alt="Reloj Smartwatch Z13 Ultra"><div class="info"><div class="name">Reloj Smartwatch Doble Malla Z13 Ultra</div><div class="price">$31.900</div></div></div>
+  </div>
+</section>
+<section class="rubro" id="auto">
+  <h2>Cargadores para Auto</h2>
+  <div class="grid">
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/04/ARTICULOS-MAYO-1-800x800.png" alt="Cargador de Auto Tipo C IBEK"><div class="info"><div class="name">Cargador de Auto Tipo C IBEK 3.1A</div><div class="price">$4.400</div></div></div>
+  </div>
+</section>
+<section class="rubro" id="soportes">
+  <h2>Soportes para Celular</h2>
+  <div class="grid">
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/07/ARTICULOS-JULIO-26-5-3-800x800.png" alt="Soporte Celular Auto Magsafe"><div class="info"><div class="name">Soporte Celular Auto Magsafe 1080°</div><div class="price">$4.600</div></div></div>
+  </div>
+</section>
+<section class="rubro" id="seguridad">
+  <h2>Seguridad</h2>
+  <div class="grid">
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/05/ARTICULOS-MAYO-2026-05-27T121138.505-800x800.png" alt="Cámara Foco IP LED Retráctil"><div class="info"><div class="name">Cámara Foco IP LED Retráctil</div><div class="price">$31.700</div></div></div>
+  </div>
+</section>
+<section class="rubro" id="hogar">
+  <h2>Hogar</h2>
+  <div class="grid">
+    <div class="card"><img src="https://dazimportadora.com.ar/wp-content/uploads/2026/05/ARTICULOS-JULIO-26-61-800x800.png" alt="Humidificador Ultrasonic"><div class="info"><div class="name">Humidificador Ultrasonic</div><div class="price">$12.400</div></div></div>
+  </div>
+</section>
+</main>
+<footer>BaraTito x Mayor · Precios sujetos a disponibilidad de stock del proveedor · Entrega programada en 24-48hs</footer>
+<a class="wa-float" href="#" onclick="return false;">💬 Pedí el tuyo</a>
+</body>
+</html>
+
+Estoy armando un catálogo digital para mi negocio de reventa mayorista-minorista llamado "BaraTito x Mayor" (slogan: "Tito tiene lo que vos buscás"). El modelo de negocio es sin stock propio: compro bajo pedido al mayorista DAZ Importadora, retiro y hago entrega programada al cliente (24-48hs).
+
+
+
+Ya tengo un archivo index.html con un catálogo de 26 productos organizados en 10 rubros (Cables y Cargadores, Audio, Computación, Iluminación, Power Bank, Smartwatch, Cargadores para Auto, Soportes para Celular, Seguridad, Hogar), con precio de costo mayorista y precio de venta ya calculado con margen.
+
+
+
+Paleta de marca: naranja #FF6B1A (primario), amarillo #FFC93C (secundario), azul oscuro #1B1F3B (contraste), blanco de fondo. Tipografía: Baloo 2 para títulos/logo, Poppins para texto.
+
+
+
+Las imágenes de producto actualmente están linkeadas directo desde el sitio del mayorista (hotlinking), lo cual no es estable a largo plazo.
+
+
+
+Ayudame a:
+
+1. Descargar y guardar localmente las imágenes de producto en una carpeta /images, actualizando los src del HTML para que apunten a los archivos locales.
+
+2. Agregar un botón de WhatsApp funcional (actualmente es un placeholder con href="#") que abra un chat con mi número de WhatsApp Business con un mensaje predefinido.
+
+3. Revisar responsividad y performance general del sitio.
+
+4. Prepararlo para publicarlo (por ejemplo con GitHub Pages, Netlify o Vercel).
